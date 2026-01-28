@@ -1,0 +1,7 @@
+## Interface: 20505
+## Title: TapTime
+## Notes: Life Tap alert for Warlocks
+## Author: Bigarch
+## Version: 1.0
+
+TapTime.lua
